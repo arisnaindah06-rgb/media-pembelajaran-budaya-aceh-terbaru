@@ -177,6 +177,8 @@ function kembaliDariMateri() {
     document.getElementById("materi").style.display = "block";
 }
 document.querySelectorAll("button").forEach(function(tombol) {
+    if (tombol.closest("#kuis")) return;
+
     tombol.addEventListener("click", function() {
         let suara = new Audio("audio/klik.mp3");
         suara.play();
